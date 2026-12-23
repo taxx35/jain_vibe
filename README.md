@@ -1,5 +1,7 @@
 # VIBE antibody modelling
 
+[![Tests](https://github.com/taxx35/jain_vibe/actions/workflows/tests.yml/badge.svg)](https://github.com/taxx35/jain_vibe/actions/workflows/tests.yml) [![7 passed](https://img.shields.io/badge/CI%20tests-7%20passed-brightgreen)](https://github.com/taxx35/jain_vibe/actions/runs/43212352150)
+
 Public, data-free code from my MSc Bioinformatics research and follow-on manuscript analysis of antibody VIBE measurements.
 
 The collaboration dataset is not redistributed here. This repository is intended to show the computational workflow, validation logic and reproducibility practices without exposing restricted assay measurements, antibody tables, private embeddings, unpublished manuscript figures or prospective mutation rankings.
@@ -110,3 +112,7 @@ See [`DATA.md`](DATA.md). All bundled example data are synthetic.
 ## Research status
 
 The follow-on manuscript is in preparation. Public code is intentionally limited to methods that can be shared without disclosing collaboration data or unpublished prospective-design material.
+
+## Licence scope
+
+[MIT terms](LICENSE) apply only to original code and documentation owned by the repository author. No licence is granted for collaboration datasets, third-party materials, unpublished manuscript content, or experimental measurements. The synthetic example is for demonstrating methods, not reproducing restricted research results.
